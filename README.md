@@ -22,6 +22,6 @@ A beginner-friendly Python practice set covering string manipulation (concatenat
                b)Repetition: Repeat elements 3 times with t_combine * 3.
 ### Indexing and slicing: 
    
-   a)Retrieve the 3rd element (t_combine[2])
-   b)first three elements (t_combine[:3]) or (t_combine[0:4]
-   c)last three elements (t_combine[-3:]).
+              a)Retrieve the 3rd element (t_combine[2])
+              b)first three elements (t_combine[:3]) or (t_combine[0:4]
+              c)last three elements (t_combine[-3:]).
