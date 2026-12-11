@@ -1,0 +1,82 @@
+string1 = 'Hello '
+string2 = 'Riya'
+Result= string1 + string2
+print(Result)
+string3 = ", welcome to Python programming"
+Result= string1 + string2 + string3
+print(Result)
+
+#output
+#  Hello Riya, welcome to Python programming
+
+# Print the first character of the string. 
+print("First character:", Result[0])
+
+#Print the last character of the string. 
+print(len(Result))
+print("Last character:", Result[40])
+
+#Print the first 5 characters of the string. 
+print(Result[0:5])
+
+# Print the last 11 characters of the string.
+
+print(Result[-11:])
+
+#Print the string in reverse.
+
+print(Result[::-1])
+
+#Use slicing and print the word “Python” from the existing string. 
+## Hello Riya, welcome to Python programming
+print(Result[-18:-12])
+
+# Write a Python program that takes a string, strM = “Python beginner tutorial” and 
+# perform the following tasks: 
+
+strM='Python beginner tutorial'
+#Convert the sentence to uppercase.
+print(strM)
+print(strM.upper())
+
+#Convert the sentence to lowercase.
+print(strM)
+print(strM.lower())
+
+#Use Capitalize and return the sentence to the original input form. 
+
+print(strM.capitalize())
+
+#Count the total number of occurrences of character ‘t’  in the string.
+print(strM)
+print(strM.count('t'))
+
+# #Replace all occurrences of “Python” with “Machine Learning”  in the input string 
+# strM = “Python beginner tutorial”
+
+print(strM)
+print(strM.replace('Python','Machine Learning'))
+
+#Create 1st tuple with values -> (10, 20, 30), 2nd tuple with values -> (40, 50, 60):
+#Concatenate the two tuples and store it in “t_combine” 
+
+t1_tuple=(10, 20, 30)
+t2_tuple=(40, 50, 60)
+t_combine = t1_tuple + t2_tuple
+print(t_combine) 
+
+#Repeat the elements of “t_combine” 3 times
+t1_tuple=(10, 20, 30)
+t2_tuple=(40, 50, 60)
+t_combine = t1_tuple + t2_tuple
+t2= t_combine * 3
+print(t2)
+
+# Access the 3rd element from “t_combine
+
+print(t_combine[2])
+
+#Access the first three elements from “t_combine” 
+print(t_combine[0:3])
+#Access the last three elements from “t_combine”
+print(t_combine[-3:])
