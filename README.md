@@ -2,7 +2,7 @@
 A beginner-friendly Python practice set covering string manipulation (concatenation, indexing, slicing, and built-in methods) and tuple operations (creation, combining, repetition, indexing, and slicing).
 ## Topics Covered
 ### String Concatenation
-                 a)Join string literals directly with +, such as "Hello " + "Riya".
+                 a)Join string literals directly with +, such as "Hello " + "Riya". (Riya used instead of zara )
                  b)Concatenate an additional string literal (such as ", welcome to Python programming") to form the complete greeting message ("Hello Riya, welcome to Python programming").
 ### String Indexing and Slicing
                   a)Using a combined string (e.g., "Hello Riya, welcome to Python programming"):
