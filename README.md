@@ -11,14 +11,17 @@ A beginner-friendly Python practice set covering string manipulation (concatenat
                   d)Step slicing: Reverse the string (s[::-1]) and extract a specific word such as "Python" using start/stop indices (s[22:28]).
 ### String Methods
 *Working with "Python beginner tutorial":* 
-                  *Case conversion: Transform text with .upper(), .lower(), and .capitalize().
-                  *Counting substrings/characters: Count occurrences of 't' with .count('t').
-                  *Replacing text: Swap "Python" for "Machine Learning" using .replace("Python", "Machine Learning").
+                  
+                  a)Case conversion: Transform text with .upper(), .lower(), and .capitalize().
+                  b)Counting substrings/characters: Count occurrences of 't' with .count('t').
+                  c)Replacing text: Swap "Python" for "Machine Learning" using .replace("Python", "Machine Learning").
 ### Tuple Operation
 *Starting with (10, 20, 30) and (40, 50, 60):*
-   a)Concatenation: Merge both tuples into t_combine using.
-   b)Repetition: Repeat elements 3 times with t_combine * 3.
-   #### Indexing and slicing: 
+   
+               a)Concatenation: Merge both tuples into t_combine using.
+               b)Repetition: Repeat elements 3 times with t_combine * 3.
+### Indexing and slicing: 
+   
    a)Retrieve the 3rd element (t_combine[2])
    b)first three elements (t_combine[:3]) or (t_combine[0:4]
    c)last three elements (t_combine[-3:]).
